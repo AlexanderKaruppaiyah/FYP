@@ -1,0 +1,114 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+*.out
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Jupyter / Notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# PyTorch / Model Checkpoints
+# =========================
+*.pt
+*.pth
+*.ckpt
+
+# Trained model directories
+models/
+backend/models/
+training/checkpoints/
+
+# =========================
+# Dataset Files
+# =========================
+data/raw/
+data/processed/
+data/graph_cache/
+data/splits/
+datasets/
+*.csv
+*.json
+*.parquet
+*.pkl
+
+# =========================
+# Playwright / Browser Artifacts
+# =========================
+playwright-report/
+test-results/
+browser-data/
+*.har
+
+# =========================
+# Temporary / Cache
+# =========================
+.cache/
+tmp/
+temp/
+*.tmp
+
+# =========================
+# Coverage Reports
+# =========================
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# =========================
+# Docker
+# =========================
+docker-compose.override.yml
+*.tar
+
+# =========================
+# Runtime profiling dumps
+# =========================
+*.trace
+*.prof
+*.heap
+*.dump
+
+# =========================
+# SQLite / Local DB
+# =========================
+*.db
+*.sqlite3
